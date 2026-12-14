@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img">
+<style>
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-56}}
+@keyframes wave{to{transform:translateX(-160px)}}
+@keyframes drip{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-34px)}}
+@keyframes join{0%,100%{transform:translateX(0)}50%{transform:translateX(14px)}}
+.pulse{animation:pulse 1.7s ease-in-out infinite}
+.flow{stroke-dasharray:10 8;animation:flow 1.4s linear infinite}
+.wave{animation:wave 4s linear infinite}
+.drip{animation:drip 1.8s ease-in infinite}
+.lift{animation:lift 5s ease-in-out infinite}
+.join{animation:join 3s ease-in-out infinite}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04141a"/><stop offset="1" stop-color="#0b2f3a"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4ff" stop-opacity=".85"/><stop offset="1" stop-color="#0a6e8a" stop-opacity=".9"/></linearGradient><pattern id="ripple" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.4" fill="#2a6f82" opacity=".45"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff8a3d"/></marker><filter id="blur"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="1100" height="520" rx="18" fill="url(#bg)"/><rect width="1100" height="520" rx="18" fill="url(#ripple)"/>
+<text x="40.0" y="52.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#e8fbff" text-anchor="start" letter-spacing="2">THE SERVER TRUSTS A HEADER THE CLIENT WRITES</text>
+<text x="40.0" y="80.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#4f7f8f" text-anchor="start">X-Operator-Level is read from the request, so anyone can claim to be the chief engineer</text>
+<rect x="40.0" y="112.0" width="238.0" height="128.0" rx="12" fill="#0a222c" stroke="#ffd23f" stroke-width="2.5"/>
+<circle cx="64" cy="136" r="14" fill="#ffd23f"/>
+<text x="64.0" y="142.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#04141a" text-anchor="middle">1</text>
+<text x="86.0" y="141.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#ffd23f" text-anchor="start">GET /</text>
+<text x="56.0" y="176.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="normal" fill="#bfe3ec" text-anchor="start">HTML comment shows</text>
+<text x="56.0" y="198.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#e8fbff" text-anchor="start">X-Operator-Level: CHIEF-ENGINEER</text>
+<line x1="281.0" y1="176.0" x2="294.7" y2="176.0" stroke="#ffd23f" stroke-width="3" class="flow" marker-end="url(#arr)"/>
+<rect x="300.7" y="112.0" width="238.0" height="128.0" rx="12" fill="#0a222c" stroke="#2dd4ff" stroke-width="2.5"/>
+<circle cx="324" cy="136" r="14" fill="#2dd4ff"/>
+<text x="324.7" y="142.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#04141a" text-anchor="middle">2</text>
+<text x="346.7" y="141.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#2dd4ff" text-anchor="start">GET /api/commands</text>
+<text x="316.7" y="176.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="normal" fill="#bfe3ec" text-anchor="start">returns a JWT whose</text>
+<text x="316.7" y="198.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#e8fbff" text-anchor="start">payload holds the command</text>
+<line x1="541.7" y1="176.0" x2="555.3" y2="176.0" stroke="#2dd4ff" stroke-width="3" class="flow" marker-end="url(#arr)"/>
+<rect x="561.3" y="112.0" width="238.0" height="128.0" rx="12" fill="#0a222c" stroke="#ff8a3d" stroke-width="2.5"/>
+<circle cx="585" cy="136" r="14" fill="#ff8a3d"/>
+<text x="585.3" y="142.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#04141a" text-anchor="middle">3</text>
+<text x="607.3" y="141.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#ff8a3d" text-anchor="start">POST /api/execute</text>
+<text x="577.3" y="176.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="normal" fill="#bfe3ec" text-anchor="start">with the header and the token</text>
+<text x="577.3" y="198.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#e8fbff" text-anchor="start">-&gt; session_token + cookie</text>
+<line x1="802.3" y1="176.0" x2="816.0" y2="176.0" stroke="#ff8a3d" stroke-width="3" class="flow" marker-end="url(#arr)"/>
+<rect x="822.0" y="112.0" width="238.0" height="128.0" rx="12" fill="#0a222c" stroke="#4ade80" stroke-width="2.5"/>
+<circle cx="846" cy="136" r="14" fill="#4ade80"/>
+<text x="846.0" y="142.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#04141a" text-anchor="middle">4</text>
+<text x="868.0" y="141.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#4ade80" text-anchor="start">POST /api/scada/</text>
+<text x="838.0" y="176.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="normal" fill="#bfe3ec" text-anchor="start">emergency-override with the</text>
+<text x="838.0" y="198.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#e8fbff" text-anchor="start">cookie -&gt; flag</text>
+<text x="40.0" y="282.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#9ec3cf" text-anchor="start">the same request, with and without the header</text>
+<rect x="40.0" y="298.0" width="500.0" height="150.0" rx="12" fill="#0a222c" stroke="#ff5470" stroke-width="2.5"/>
+<text x="60.0" y="328.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#ff5470" text-anchor="start">POST /api/execute</text>
+<text x="60.0" y="354.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#bfe3ec" text-anchor="start">Authorization: Bearer &lt;token&gt;</text>
+<text x="60.0" y="380.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#bfe3ec" text-anchor="start">(no X-Operator-Level)</text>
+<text x="60.0" y="418.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#ff5470" text-anchor="start">403  operator level required</text>
+<rect x="560.0" y="298.0" width="500.0" height="150.0" rx="12" fill="#0a222c" stroke="#4ade80" stroke-width="2.5"/>
+<text x="580.0" y="328.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#4ade80" text-anchor="start">POST /api/execute</text>
+<text x="580.0" y="354.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#bfe3ec" text-anchor="start">Authorization: Bearer &lt;token&gt;</text>
+<text x="580.0" y="380.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#ffd23f" text-anchor="start">X-Operator-Level: CHIEF-ENGINEER</text>
+<text x="580.0" y="418.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#4ade80" text-anchor="start">200  session_token + Set-Cookie</text>
+<text x="40.0" y="486.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#4ade80" text-anchor="start">fix: decide the level on the server from the authenticated identity, never from a request header</text>
+</svg>
